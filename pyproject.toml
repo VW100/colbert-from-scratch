@@ -1,0 +1,16 @@
+[project]
+name = "colbert-from-scratch"
+version = "0.1.0"
+description = "ColBERT from scratch: neural search that compares texts word by word"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "transformers>=4.46", "numpy", "nltk"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pyarrow"]
+train = ["pyarrow", "matplotlib"]
+
+[tool.setuptools]
+packages = ["colbert"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
