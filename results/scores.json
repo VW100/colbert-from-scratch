@@ -1,0 +1,371 @@
+{
+ "device": "Tesla T4",
+ "rows": [
+  {
+   "method": "bm25",
+   "dataset": "scifact",
+   "ndcg10": 0.6756429945219871,
+   "recall100": 0.9253333333333335,
+   "milliseconds": 0.3802030005317647,
+   "queries": 300
+  },
+  {
+   "method": "bm25",
+   "dataset": "nfcorpus",
+   "ndcg10": 0.32107134131491627,
+   "recall100": 0.24962052756202543,
+   "milliseconds": 0.07734300015727058,
+   "queries": 323
+  },
+  {
+   "method": "bm25",
+   "dataset": "scidocs",
+   "ndcg10": 0.15006125929101183,
+   "recall100": 0.3478333333333334,
+   "milliseconds": 1.5453110008820659,
+   "queries": 1000
+  },
+  {
+   "method": "bm25",
+   "dataset": "arguana",
+   "ndcg10": 0.40270470696888944,
+   "recall100": 0.9331436699857752,
+   "milliseconds": 1.7592450003576232,
+   "queries": 1406
+  },
+  {
+   "method": "bm25",
+   "dataset": "fiqa",
+   "ndcg10": 0.23873847239613594,
+   "recall100": 0.538234335109335,
+   "milliseconds": 4.201623000881227,
+   "queries": 648
+  },
+  {
+   "method": "late",
+   "dataset": "scifact",
+   "megabytes": 312.675328,
+   "documents": 5183,
+   "documents_per_second": 206.01010644692485,
+   "ndcg10": 0.6457653573374321,
+   "recall100": 0.8776666666666667,
+   "milliseconds": 21.928583500084642,
+   "queries": 300
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 2,
+   "dataset": "scifact",
+   "megabytes": 55.206196,
+   "ndcg10": 0.6444017268321965,
+   "recall100": 0.8843333333333334,
+   "milliseconds": 20.598738500666514,
+   "queries": 300
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 4,
+   "dataset": "scifact",
+   "megabytes": 55.206196,
+   "ndcg10": 0.6444017268321965,
+   "recall100": 0.8776666666666667,
+   "milliseconds": 31.547431500257517,
+   "queries": 300
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 8,
+   "dataset": "scifact",
+   "megabytes": 55.206196,
+   "ndcg10": 0.6444017268321965,
+   "recall100": 0.8776666666666667,
+   "milliseconds": 42.49527750107518,
+   "queries": 300
+  },
+  {
+   "method": "late, 1 bits",
+   "probes": 4,
+   "dataset": "scifact",
+   "megabytes": 35.663988,
+   "ndcg10": 0.6395900222402149,
+   "recall100": 0.8843333333333334,
+   "milliseconds": 30.6793244990331,
+   "queries": 300
+  },
+  {
+   "method": "late",
+   "dataset": "nfcorpus",
+   "megabytes": 219.012864,
+   "documents": 3633,
+   "documents_per_second": 206.520359036995,
+   "ndcg10": 0.2926122236320543,
+   "recall100": 0.26623885497891664,
+   "milliseconds": 15.198987999610836,
+   "queries": 323
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 2,
+   "dataset": "nfcorpus",
+   "megabytes": 41.02628,
+   "ndcg10": 0.28971570008514047,
+   "recall100": 0.26691891839711196,
+   "milliseconds": 5.634093000480789,
+   "queries": 323
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 4,
+   "dataset": "nfcorpus",
+   "megabytes": 41.02628,
+   "ndcg10": 0.28851086352181665,
+   "recall100": 0.28062670734237033,
+   "milliseconds": 8.841161999953329,
+   "queries": 323
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 8,
+   "dataset": "nfcorpus",
+   "megabytes": 41.02628,
+   "ndcg10": 0.2895170477324272,
+   "recall100": 0.2769441484822532,
+   "milliseconds": 14.295348999439739,
+   "queries": 323
+  },
+  {
+   "method": "late, 1 bits",
+   "probes": 4,
+   "dataset": "nfcorpus",
+   "megabytes": 27.337976,
+   "ndcg10": 0.28724163103703837,
+   "recall100": 0.2796492945386933,
+   "milliseconds": 8.709080000699032,
+   "queries": 323
+  },
+  {
+   "method": "late",
+   "dataset": "scidocs",
+   "megabytes": 1234.108928,
+   "documents": 25657,
+   "documents_per_second": 226.83925389998723,
+   "ndcg10": 0.12871127925012046,
+   "recall100": 0.32770000000000005,
+   "milliseconds": 81.08068100045784,
+   "queries": 1000
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 2,
+   "dataset": "scidocs",
+   "megabytes": 203.0608,
+   "ndcg10": 0.13033423491284854,
+   "recall100": 0.33795000000000003,
+   "milliseconds": 29.05053950053116,
+   "queries": 1000
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 4,
+   "dataset": "scidocs",
+   "megabytes": 203.0608,
+   "ndcg10": 0.1301231422252593,
+   "recall100": 0.33635000000000004,
+   "milliseconds": 49.126681499728875,
+   "queries": 1000
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 8,
+   "dataset": "scidocs",
+   "megabytes": 203.0608,
+   "ndcg10": 0.1301231422252593,
+   "recall100": 0.3355000000000001,
+   "milliseconds": 80.14476949938398,
+   "queries": 1000
+  },
+  {
+   "method": "late, 1 bits",
+   "probes": 4,
+   "dataset": "scidocs",
+   "megabytes": 125.928992,
+   "ndcg10": 0.1309945055118734,
+   "recall100": 0.33476666666666666,
+   "milliseconds": 47.83001649957441,
+   "queries": 1000
+  },
+  {
+   "method": "late",
+   "dataset": "arguana",
+   "megabytes": 381.951232,
+   "documents": 8674,
+   "documents_per_second": 279.01482101734956,
+   "ndcg10": 0.3740364095232636,
+   "recall100": 0.883357041251778,
+   "milliseconds": 24.19438650031225,
+   "queries": 1406
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 2,
+   "dataset": "arguana",
+   "megabytes": 65.172656,
+   "ndcg10": 0.3727053896752366,
+   "recall100": 0.8904694167852063,
+   "milliseconds": 20.429254499504168,
+   "queries": 1406
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 4,
+   "dataset": "arguana",
+   "megabytes": 65.172656,
+   "ndcg10": 0.3727053896752366,
+   "recall100": 0.8862019914651493,
+   "milliseconds": 31.054553000103624,
+   "queries": 1406
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 8,
+   "dataset": "arguana",
+   "megabytes": 65.172656,
+   "ndcg10": 0.3727053896752366,
+   "recall100": 0.8854907539118065,
+   "milliseconds": 44.47386349966109,
+   "queries": 1406
+  },
+  {
+   "method": "late, 1 bits",
+   "probes": 4,
+   "dataset": "arguana",
+   "megabytes": 41.300704,
+   "ndcg10": 0.3779518316622951,
+   "recall100": 0.8869132290184921,
+   "milliseconds": 30.231487499804643,
+   "queries": 1406
+  },
+  {
+   "method": "late",
+   "dataset": "fiqa",
+   "megabytes": 1872.418816,
+   "documents": 57638,
+   "documents_per_second": 294.2880093258379,
+   "ndcg10": 0.24993000795482556,
+   "recall100": 0.5508053332127406,
+   "milliseconds": 101.8635689997609,
+   "queries": 648
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 2,
+   "dataset": "fiqa",
+   "megabytes": 299.980224,
+   "ndcg10": 0.25129314347962517,
+   "recall100": 0.5477912690875654,
+   "milliseconds": 38.37999499955913,
+   "queries": 648
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 4,
+   "dataset": "fiqa",
+   "megabytes": 299.980224,
+   "ndcg10": 0.2511336890432276,
+   "recall100": 0.5460569951310692,
+   "milliseconds": 63.82935199962958,
+   "queries": 648
+  },
+  {
+   "method": "late, 2 bits",
+   "probes": 8,
+   "dataset": "fiqa",
+   "megabytes": 299.980224,
+   "ndcg10": 0.25111014906073986,
+   "recall100": 0.5452853901927976,
+   "milliseconds": 104.18493399993167,
+   "queries": 648
+  },
+  {
+   "method": "late, 1 bits",
+   "probes": 4,
+   "dataset": "fiqa",
+   "megabytes": 182.954048,
+   "ndcg10": 0.24158761146748664,
+   "recall100": 0.5524447817271891,
+   "milliseconds": 62.71440850014187,
+   "queries": 648
+  },
+  {
+   "method": "single",
+   "dataset": "scifact",
+   "megabytes": 7.961088,
+   "documents": 5183,
+   "documents_per_second": 208.41429549954526,
+   "ndcg10": 0.3782311912714516,
+   "recall100": 0.731,
+   "milliseconds": 0.2609919993119547,
+   "queries": 300
+  },
+  {
+   "method": "single",
+   "dataset": "nfcorpus",
+   "megabytes": 5.580288,
+   "documents": 3633,
+   "documents_per_second": 206.24392401303496,
+   "ndcg10": 0.2178291754736148,
+   "recall100": 0.21940829426117947,
+   "milliseconds": 0.23711699941486586,
+   "queries": 323
+  },
+  {
+   "method": "single",
+   "dataset": "scidocs",
+   "megabytes": 39.409152,
+   "documents": 25657,
+   "documents_per_second": 228.22344780788174,
+   "ndcg10": 0.0859263924170317,
+   "recall100": 0.23585000000000003,
+   "milliseconds": 0.32766200092737563,
+   "queries": 1000
+  },
+  {
+   "method": "single",
+   "dataset": "arguana",
+   "megabytes": 13.323264,
+   "documents": 8674,
+   "documents_per_second": 282.1666039416793,
+   "ndcg10": 0.23025885422884076,
+   "recall100": 0.8115220483641536,
+   "milliseconds": 0.2660509999259375,
+   "queries": 1406
+  },
+  {
+   "method": "single",
+   "dataset": "fiqa",
+   "megabytes": 88.531968,
+   "documents": 57638,
+   "documents_per_second": 295.72277413555355,
+   "ndcg10": 0.1486262681641661,
+   "recall100": 0.43350381186029335,
+   "milliseconds": 0.6255259995668894,
+   "queries": 648
+  },
+  {
+   "method": "late",
+   "dataset": "msmarco re-ranking",
+   "mrr10": 0.27555158730158735,
+   "standard_error": 0.01178408821755199,
+   "queries": 1000,
+   "minutes": 28.867338967323303
+  },
+  {
+   "method": "single",
+   "dataset": "msmarco re-ranking",
+   "mrr10": 0.24705000000000002,
+   "standard_error": 0.011358746362542454,
+   "queries": 1000,
+   "minutes": 29.210620001951852
+  }
+ ]
+}
