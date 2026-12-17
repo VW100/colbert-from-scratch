@@ -10,6 +10,18 @@ I trained ColBERT and a one-vector model on MS MARCO, about 3 hours each on one 
 
 ![Search quality on five BEIR collections](results/quality.png)
 
+| nDCG@10 | SciFact | NFCorpus | SCIDOCS | ArguAna | FiQA |
+|---|---|---|---|---|---|
+| **ColBERT, this repository** | **.646** | **.293** | **.129** | **.374** | **.250** |
+| ColBERT, published in BEIR | .671 | .305 | .145 | .233* | .317 |
+| One vector per text, same training as mine | .378 | .218 | .086 | .230 | .149 |
+| BM25, my implementation | .676 | .321 | .150 | .403 | .239 |
+| BM25, published in BEIR | .665 | .325 | .158 | .315* | .236 |
+
+\* Not comparable with my numbers: the published ArguAna scores let each question find its own text (see [Differences](#differences-from-the-paper)).
+
+**Compute:** 22,000 steps of 32 questions per model, about 3 hours each on one Tesla T4. Both models trained at the same time on Kaggle's two free T4s, and scoring everything took another 1.5 hours. The paper trained for 200,000 steps. I compare with the original ColBERT rather than ColBERTv2, because this repository reproduces the original training; ColBERTv2 is trained differently, by distillation from a larger re-ranking model.
+
 - **Late interaction carries over to new subjects.** On every collection, ColBERT beats the one-vector model trained the same way. On SciFact it scores .646 against .378.
 - **Close to the paper on three of four comparable collections:** SciFact .646 against .671, NFCorpus .293 against .305, SCIDOCS .129 against .145. That came from 11% of the paper's training steps. FiQA is further behind, at .250 against .317.
 - **Plain word matching is hard to beat.** BM25 still wins on four of the five collections. In the BEIR paper, too, ColBERT lost to BM25 on NFCorpus, SCIDOCS and ArguAna.
