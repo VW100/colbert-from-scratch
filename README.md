@@ -56,8 +56,10 @@ docs = ["The Eiffel Tower was finished in 1889 for the World Fair in Paris.",
         "Mitochondria produce most of the energy a cell uses."]
 index = Index(model.embed(docs, query=False))
 scores, found = index.search(model.embed(["what powers a cell"], query=True)[0], k=2)
-print([docs[i] for i in found.tolist()])   # the mitochondria sentence first, though it shares only the word "cell"
+print([docs[i] for i in found.tolist()])   # the mitochondria sentence comes first
 ```
+
+It shares only the word "cell" with the question.
 
 ## How it works
 
@@ -81,7 +83,8 @@ Most neural search squeezes a whole text into one vector, and details get lost. 
 pip install -e ".[dev,train]"
 python -m pytest
 python -m colbert.train --kind late --out runs/late --steps 22000
-python -m colbert.train --kind single --out runs/single --steps 22000     # one vector per text, for comparison
+# the one-vector model, for comparison
+python -m colbert.train --kind single --out runs/single --steps 22000
 python scripts/evaluate.py --models runs/late runs/single --out results/scores.json
 ```
 
